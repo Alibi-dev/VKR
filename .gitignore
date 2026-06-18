@@ -1,0 +1,22 @@
+# Системные файлы macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Иконки папок
+Icon?
+
+# Файлы эскизов и кастомных настроек папок
+._*
+
+# Файлы Spotlight и корзины
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Файлы локализации папок
+.localized

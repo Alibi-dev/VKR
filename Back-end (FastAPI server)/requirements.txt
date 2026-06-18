@@ -1,0 +1,28 @@
+# Environment variable management
+python-dotenv
+
+# Web framework and server
+fastapi[standard]==0.128.0
+uvicorn[standard]==0.40.0
+
+# Database drivers and ORM
+asyncpg
+sqlalchemy
+psycopg2-binary
+greenlet
+
+# Authentication and security
+python-jose[cryptography]
+passlib==1.7.4
+bcrypt==3.2.0
+
+# Data validation and settings management
+pydantic
+pydantic-settings
+
+
+python-jose
+python-multipart
+
+pillow==12.1.0
+
